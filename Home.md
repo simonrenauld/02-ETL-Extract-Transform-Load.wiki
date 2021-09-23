@@ -11,3 +11,7 @@ A component of the Microsoft SQL Server database software that can be used to pe
 [install-sql-server-integration-services-in-visual-studio-2019](https://www.mssqltips.com/sqlservertip/6481/install-sql-server-integration-services-in-visual-studio-2019/)
 
 **Packages Password**:  123456
+
+### 1.2. Push Packages to GIT Hub
+
+Click on view on Top of SSIS and select team explorer and connect to github
