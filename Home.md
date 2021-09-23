@@ -12,5 +12,10 @@ A component of the Microsoft SQL Server database software that can be used to pe
 
 **Packages Password**:  123456
 
-### 1.2. Clone Folder into Visual Studio 2019
+### 1.2. Push Packages to GIT Hub
 
+Clone SSIS folder to local when starting VS Studio 2019
+
+Click on view on Top of SSIS and select team explorer and connect to Git Hub 
+
+![](https://github.com/simonrenauld/02-ETL-Extract-Transform-Load/blob/main/pics/SSIS_Connect_GIT.PNG)
