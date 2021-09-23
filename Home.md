@@ -12,6 +12,5 @@ A component of the Microsoft SQL Server database software that can be used to pe
 
 **Packages Password**:  123456
 
-### 1.2. Push Packages to GIT Hub
+### 1.2. Clone Folder into Visual Studio 2019
 
-Click on view on Top of SSIS and select team explorer and connect to github
