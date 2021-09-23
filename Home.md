@@ -5,3 +5,8 @@ ETL Stands for extract, transform and load. A data integration process that comb
 ## 1. SQL Server Integration Services
 
 A component of the Microsoft SQL Server database software that can be used to perform a broad range of data migration tasks.
+
+### 1.1. SSIS Installation
+
+[install-sql-server-integration-services-in-visual-studio-2019](https://www.mssqltips.com/sqlservertip/6481/install-sql-server-integration-services-in-visual-studio-2019/)
+
