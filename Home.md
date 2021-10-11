@@ -30,6 +30,6 @@ This section describes data manipulation and reprocessing packages in SSIS
 This section shows to automate a SSIS data flow to get raw customers data and batch geocode Google API. 
 
 
-![]("https://github.com/simonrenauld/02-ETL-Extract-Transform-Load/blob/main/pics/Automate%20Geocoding%20and%20Reprocessing%20in%20SSIS.PNG")
+![](https://github.com/simonrenauld/02-ETL-Extract-Transform-Load/blob/main/pics/Automate%20Geocoding%20and%20Reprocessing%20in%20SSIS.PNG)
 
 
