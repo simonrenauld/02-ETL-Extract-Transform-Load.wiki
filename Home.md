@@ -23,6 +23,8 @@ Click on view on Top of SSIS and select team explorer and connect to Git Hub
 
 ## 2. Reprocessing with SSIS 
 
+This section describes data manipulation and reprocessing packages in SSIS
+
 ### 2.1. Push Packages to GIT Hub
 
 This section shows to automate a SSIS data flow to get raw customers data and batch geocode Google API. 
