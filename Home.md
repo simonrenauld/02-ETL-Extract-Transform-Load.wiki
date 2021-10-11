@@ -25,11 +25,13 @@ Click on view on Top of SSIS and select team explorer and connect to Git Hub
 
 This section describes data manipulation and reprocessing packages in SSIS
 
-### 2.1. Push Packages to GIT Hub
+### 2.1. Geocoding Package
 
 This section shows to automate a SSIS data flow to get raw customers data and batch geocode Google API. 
 
 
 ![](https://github.com/simonrenauld/02-ETL-Extract-Transform-Load/blob/main/pics/Automate%20Geocoding%20and%20Reprocessing%20in%20SSIS.PNG)
 
+### 2.2. Google sheets Script to Azure
 
+This section shows how to create a Google sheets App script which will be do a trigger export into Azure blob Storage and store information into our SQL database. 
